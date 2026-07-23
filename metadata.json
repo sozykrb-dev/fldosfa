@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Real Estate AI Bot - Belgiki",
+  "description": "نظام وتساب ذكي ومساعد مبيعات لشركة البلجيكي لشقق الإسكندرية المفروشة (المندرة، العصافرة، خالد بن الوليد، المنتزه)، يقوم بإرسال صور الشقق واستخراج تفاصيل الحجز تلقائياً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
